@@ -17,11 +17,4 @@ No balls, wides and byes come from the cards too. The full rules are under **How
 
 The match saves itself after every ball, so closing the page and coming back carries on where you left off. **Saved games** keeps named saves and can download or load a backup file to move a match to another device. Saves live in the browser's local storage, so each browser and device keeps its own.
 
-## Putting it on GitHub Pages
-
-1. Create a new public repository on GitHub (for example `over-and-out`).
-2. Upload `index.html` (and this README) to the repository's main branch.
-3. In the repository, open **Settings → Pages**, set **Source** to "Deploy from a branch", choose `main` and `/ (root)`, and save.
-4. After a minute the game is live at `https://<your-username>.github.io/over-and-out/`.
-
 The page loads two typefaces from Google Fonts. Without internet access it falls back to system fonts and plays the same.
